@@ -1,5 +1,5 @@
 **[XYAI精灵小元](https://github.com/XYAIStudio/xyai-xiaoyuan)**  
-*XYAI Xiaoyuan*
+_XYAI Xiaoyuan_
 
 - [[Home|首页 / Home]]
 - [[快速开始]] · [[Quick Start]]

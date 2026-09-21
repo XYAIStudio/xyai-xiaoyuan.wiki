@@ -6,14 +6,14 @@
 
 ## Layout
 
-| Path | Role |
-| ---- | ---- |
-| `src/windows/` | Pet / chat / settings |
-| `src/lib/providers/` | Backend plugins, registry, HTTP |
-| `src/lib/poseMachine.ts` | Pose state machine |
-| `src/lib/mascots.ts` | 16 official poses |
-| `scripts/mock-backends.mjs` | Local FreeOS / openXYOS / Grok Bot mocks |
-| `src-tauri/` | Windows, tray, config, keychain, shortcuts, idle |
+| Path                        | Role                                             |
+| --------------------------- | ------------------------------------------------ |
+| `src/windows/`              | Pet / chat / settings                            |
+| `src/lib/providers/`        | Backend plugins, registry, HTTP                  |
+| `src/lib/poseMachine.ts`    | Pose state machine                               |
+| `src/lib/mascots.ts`        | 16 official poses                                |
+| `scripts/mock-backends.mjs` | Local FreeOS / openXYOS / Grok Bot mocks         |
+| `src-tauri/`                | Windows, tray, config, keychain, shortcuts, idle |
 
 Window labels: `pet`, `chat`, `settings`. Browser preview uses `?window=` on the same React entry.
 

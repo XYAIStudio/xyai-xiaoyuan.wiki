@@ -17,14 +17,14 @@ Or `make install` then `make dev`. First launch compiles Rust.
 
 You should see: always-on-top Xiaoyuan, a tray menu, click to cycle poses, double-click to open chat, right-click for 16 expressions / pat / feed / goodnight.
 
-| Shortcut | Action |
-| -------- | ------ |
-| `CmdOrCtrl+Shift+Y` | Show Xiaoyuan |
+| Shortcut            | Action                    |
+| ------------------- | ------------------------- |
+| `CmdOrCtrl+Shift+Y` | Show Xiaoyuan             |
 | `CmdOrCtrl+Shift+H` | Open current backend home |
-| `CmdOrCtrl+Shift+C` | Open chat |
-| `CmdOrCtrl+Shift+T` | Toggle click-through |
-| `CmdOrCtrl+Shift+P` | Pomodoro start/stop |
-| `CmdOrCtrl+Shift+K` | Pat |
+| `CmdOrCtrl+Shift+C` | Open chat                 |
+| `CmdOrCtrl+Shift+T` | Toggle click-through      |
+| `CmdOrCtrl+Shift+P` | Pomodoro start/stop       |
+| `CmdOrCtrl+Shift+K` | Pat                       |
 
 Edit shortcuts under **Settings → Shortcuts**.
 
